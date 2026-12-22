@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Renamed repository to `prettier_config_hive`
 * Line endings of the files normalized to LF
 * Formatted files use LF line endings
+* Latest version of the checkout action in the CI workflows
 
 ### Fixed
 
