@@ -24,7 +24,7 @@
         "upgrade": "npx sort-package-json && ncu -u"
     },
     "devDependencies": {
-        "npm-check-updates": "^12.3.0",
+        "npm-check-updates": "^23.1.0",
         "sort-package-json": "^1.54.0"
     }
 }
